@@ -47,7 +47,7 @@
     "espnAthleteId": "4431611",
     "espnTeamId": "3",
     "teamGamesPlayed": 11,
-    "lastSync": "2026-12-04T09:10:33.383Z"
+    "lastSync": "2026-12-04T18:01:24.825Z"
   },
   {
     "id": "bills-wins",
@@ -66,7 +66,7 @@
     "user": "Sean",
     "ties": 0,
     "teamGamesPlayed": 11,
-    "lastSync": "2026-12-04T09:10:33.429Z"
+    "lastSync": "2026-12-04T18:01:24.839Z"
   },
   {
     "id": "lions-wins",
@@ -85,7 +85,7 @@
     "user": "Sean",
     "ties": 0,
     "teamGamesPlayed": 11,
-    "lastSync": "2026-12-04T09:10:33.465Z"
+    "lastSync": "2026-12-04T18:01:24.849Z"
   },
   {
     "id": "jaxson-dart-rush-yds",
@@ -104,7 +104,7 @@
     "user": "Sean",
     "espnAthleteId": "4689114",
     "espnTeamId": "19",
-    "lastSync": "2026-12-04T09:10:33.963Z",
+    "lastSync": "2026-12-04T18:01:25.309Z",
     "teamGamesPlayed": 11
   },
   {
@@ -124,7 +124,7 @@
     "user": "Sean",
     "espnAthleteId": "4723086",
     "espnTeamId": "3",
-    "lastSync": "2026-12-04T09:10:34.211Z",
+    "lastSync": "2026-12-04T18:01:25.754Z",
     "teamGamesPlayed": 11
   },
   {
@@ -150,7 +150,7 @@
         "user": "Sean",
         "espnAthleteId": "4360689",
         "espnTeamId": "18",
-        "lastSync": "2026-12-04T09:10:34.762Z",
+        "lastSync": "2026-12-04T18:01:26.223Z",
         "teamGamesPlayed": 11
       },
       {
@@ -164,7 +164,7 @@
         "user": "Sean",
         "espnAthleteId": "4689114",
         "espnTeamId": "19",
-        "lastSync": "2026-12-04T09:10:35.009Z",
+        "lastSync": "2026-12-04T18:01:26.473Z",
         "teamGamesPlayed": 11
       },
       {
@@ -179,7 +179,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:35.361Z"
+        "lastSync": "2026-12-04T18:01:27.019Z"
       },
       {
         "subject": "Makai Lemon",
@@ -193,7 +193,7 @@
         "espnAthleteId": "4870795",
         "espnTeamId": "21",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:35.712Z"
+        "lastSync": "2026-12-04T18:01:27.490Z"
       }
     ]
   },
@@ -221,7 +221,7 @@
         "espnAthleteId": "4038941",
         "espnTeamId": "24",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:36.104Z"
+        "lastSync": "2026-12-04T18:01:27.983Z"
       },
       {
         "subject": "Brock Bowers",
@@ -234,7 +234,7 @@
         "user": "Sean",
         "espnAthleteId": "4432665",
         "espnTeamId": "13",
-        "lastSync": "2026-12-04T09:10:36.603Z",
+        "lastSync": "2026-12-04T18:01:28.499Z",
         "teamGamesPlayed": 12
       }
     ]
@@ -262,7 +262,7 @@
         "user": "Sean",
         "espnAthleteId": "4259545",
         "espnTeamId": "3",
-        "lastSync": "2026-12-04T09:10:36.849Z",
+        "lastSync": "2026-12-04T18:01:28.846Z",
         "teamGamesPlayed": 11
       },
       {
@@ -277,7 +277,7 @@
         "espnAthleteId": "3915416",
         "espnTeamId": "2",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:37.186Z"
+        "lastSync": "2026-12-04T18:01:29.517Z"
       }
     ]
   },
@@ -305,7 +305,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:37.431Z"
+        "lastSync": "2026-12-04T18:01:29.767Z"
       },
       {
         "subject": "Ashton Jeanty",
@@ -318,7 +318,7 @@
         "user": "Sean",
         "espnAthleteId": "4890973",
         "espnTeamId": "13",
-        "lastSync": "2026-12-04T09:10:37.863Z",
+        "lastSync": "2026-12-04T18:01:30.042Z",
         "teamGamesPlayed": 12
       },
       {
@@ -332,7 +332,7 @@
         "user": "Sean",
         "espnAthleteId": "4870808",
         "espnTeamId": "22",
-        "lastSync": "2026-12-04T09:10:38.305Z",
+        "lastSync": "2026-12-04T18:01:30.522Z",
         "teamGamesPlayed": 12
       },
       {
@@ -346,7 +346,7 @@
         "user": "Sean",
         "espnAthleteId": "4430737",
         "espnTeamId": "14",
-        "lastSync": "2026-12-04T09:10:38.859Z",
+        "lastSync": "2026-12-04T18:01:31.116Z",
         "teamGamesPlayed": 12
       }
     ]
@@ -375,7 +375,7 @@
         "espnAthleteId": "4431611",
         "espnTeamId": "3",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:39.113Z"
+        "lastSync": "2026-12-04T18:01:31.365Z"
       },
       {
         "subject": "Jonathan Taylor",
@@ -389,7 +389,7 @@
         "espnAthleteId": "4242335",
         "espnTeamId": "11",
         "teamGamesPlayed": 12,
-        "lastSync": "2026-12-04T09:10:39.736Z"
+        "lastSync": "2026-12-04T18:01:31.772Z"
       },
       {
         "subject": "DJ Moore",
@@ -403,7 +403,7 @@
         "espnAthleteId": "3915416",
         "espnTeamId": "2",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:39.980Z"
+        "lastSync": "2026-12-04T18:01:32.019Z"
       }
     ]
   },
@@ -430,7 +430,7 @@
         "user": "Sean",
         "espnAthleteId": "4430737",
         "espnTeamId": "14",
-        "lastSync": "2026-12-04T09:10:40.222Z",
+        "lastSync": "2026-12-04T18:01:32.267Z",
         "teamGamesPlayed": 12
       },
       {
@@ -445,7 +445,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:40.466Z"
+        "lastSync": "2026-12-04T18:01:32.519Z"
       },
       {
         "subject": "DJ Moore",
@@ -459,7 +459,7 @@
         "espnAthleteId": "3915416",
         "espnTeamId": "2",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:40.708Z"
+        "lastSync": "2026-12-04T18:01:32.768Z"
       },
       {
         "subject": "Wan'Dale Robinson",
@@ -472,7 +472,7 @@
         "user": "Sean",
         "espnAthleteId": "4569587",
         "espnTeamId": "10",
-        "lastSync": "2026-12-04T09:10:41.057Z",
+        "lastSync": "2026-12-04T18:01:33.226Z",
         "teamGamesPlayed": 11
       }
     ]
@@ -500,7 +500,7 @@
         "user": "Sean",
         "espnAthleteId": "4575131",
         "espnTeamId": "28",
-        "lastSync": "2026-12-04T09:10:41.397Z",
+        "lastSync": "2026-12-04T18:01:33.758Z",
         "teamGamesPlayed": 11
       },
       {
@@ -514,7 +514,7 @@
         "user": "Sean",
         "espnAthleteId": "4567048",
         "espnTeamId": "12",
-        "lastSync": "2026-12-04T09:10:42.087Z",
+        "lastSync": "2026-12-04T18:01:34.056Z",
         "teamGamesPlayed": 12,
         "status": "hit"
       },
@@ -529,7 +529,7 @@
         "user": "Sean",
         "espnAthleteId": "4361579",
         "espnTeamId": "6",
-        "lastSync": "2026-12-04T09:10:42.435Z",
+        "lastSync": "2026-12-04T18:01:34.813Z",
         "teamGamesPlayed": 12
       }
     ]
@@ -558,7 +558,7 @@
         "espnAthleteId": "3912547",
         "espnTeamId": "26",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:42.773Z"
+        "lastSync": "2026-12-04T18:01:35.303Z"
       },
       {
         "subject": "Matthew Stafford",
@@ -571,7 +571,7 @@
         "user": "Sean",
         "espnAthleteId": "12483",
         "espnTeamId": "14",
-        "lastSync": "2026-12-04T09:10:43.040Z",
+        "lastSync": "2026-12-04T18:01:35.672Z",
         "teamGamesPlayed": 12
       },
       {
@@ -585,7 +585,7 @@
         "user": "Sean",
         "espnAthleteId": "4569587",
         "espnTeamId": "10",
-        "lastSync": "2026-12-04T09:10:43.283Z",
+        "lastSync": "2026-12-04T18:01:35.933Z",
         "teamGamesPlayed": 11
       },
       {
@@ -599,7 +599,7 @@
         "user": "Sean",
         "espnAthleteId": "4695883",
         "espnTeamId": "29",
-        "lastSync": "2026-12-04T09:10:43.632Z",
+        "lastSync": "2026-12-04T18:01:36.585Z",
         "teamGamesPlayed": 11,
         "status": "hit"
       }
@@ -629,7 +629,7 @@
         "espnAthleteId": "4431611",
         "espnTeamId": "3",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:43.876Z"
+        "lastSync": "2026-12-04T18:01:36.889Z"
       },
       {
         "subject": "Bo Nix",
@@ -643,7 +643,7 @@
         "espnAthleteId": "4426338",
         "espnTeamId": "7",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:44.212Z"
+        "lastSync": "2026-12-04T18:01:37.400Z"
       },
       {
         "subject": "Javonte Williams",
@@ -656,7 +656,7 @@
         "user": "Sean",
         "espnAthleteId": "4361579",
         "espnTeamId": "6",
-        "lastSync": "2026-12-04T09:10:44.463Z",
+        "lastSync": "2026-12-04T18:01:37.650Z",
         "teamGamesPlayed": 12
       },
       {
@@ -671,7 +671,7 @@
         "espnAthleteId": "4362249",
         "espnTeamId": "9",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:44.944Z"
+        "lastSync": "2026-12-04T18:01:38.251Z"
       }
     ]
   },
@@ -698,7 +698,7 @@
         "user": "Sean",
         "espnAthleteId": "4361579",
         "espnTeamId": "6",
-        "lastSync": "2026-12-04T09:10:45.190Z",
+        "lastSync": "2026-12-04T18:01:38.499Z",
         "teamGamesPlayed": 12
       },
       {
@@ -712,7 +712,7 @@
         "user": "Sean",
         "espnAthleteId": "4689114",
         "espnTeamId": "19",
-        "lastSync": "2026-12-04T09:10:45.460Z",
+        "lastSync": "2026-12-04T18:01:38.807Z",
         "teamGamesPlayed": 11
       },
       {
@@ -727,7 +727,7 @@
         "espnAthleteId": "4431459",
         "espnTeamId": "11",
         "teamGamesPlayed": 12,
-        "lastSync": "2026-12-04T09:10:45.861Z"
+        "lastSync": "2026-12-04T18:01:39.131Z"
       },
       {
         "subject": "Kyren Williams",
@@ -740,7 +740,7 @@
         "user": "Sean",
         "espnAthleteId": "4430737",
         "espnTeamId": "14",
-        "lastSync": "2026-12-04T09:10:46.108Z",
+        "lastSync": "2026-12-04T18:01:39.382Z",
         "teamGamesPlayed": 12
       },
       {
@@ -755,7 +755,7 @@
         "espnAthleteId": "4426338",
         "espnTeamId": "7",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:46.350Z"
+        "lastSync": "2026-12-04T18:01:39.635Z"
       },
       {
         "subject": "Chase Brown",
@@ -769,7 +769,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 11,
-        "lastSync": "2026-12-04T09:10:46.644Z"
+        "lastSync": "2026-12-04T18:01:39.969Z"
       }
     ]
   },
@@ -919,7 +919,7 @@
     "user": "Zach",
     "ties": 0,
     "teamGamesPlayed": 11,
-    "lastSync": "2026-12-04T09:10:46.680Z"
+    "lastSync": "2026-12-04T18:01:39.980Z"
   },
   {
     "id": "zach-justin-herbert-mvp",
@@ -956,7 +956,7 @@
     "espnAthleteId": "4431611",
     "espnTeamId": "3",
     "teamGamesPlayed": 11,
-    "lastSync": "2026-12-04T09:10:46.966Z"
+    "lastSync": "2026-12-04T18:01:40.284Z"
   },
   {
     "id": "zach-dart-jeanty-rush-parlay",
@@ -982,7 +982,7 @@
         "user": "Zach",
         "espnAthleteId": "4689114",
         "espnTeamId": "19",
-        "lastSync": "2026-12-04T09:10:47.235Z",
+        "lastSync": "2026-12-04T18:01:40.582Z",
         "teamGamesPlayed": 11
       },
       {
@@ -996,7 +996,7 @@
         "user": "Zach",
         "espnAthleteId": "4890973",
         "espnTeamId": "13",
-        "lastSync": "2026-12-04T09:10:47.485Z",
+        "lastSync": "2026-12-04T18:01:40.882Z",
         "teamGamesPlayed": 12
       }
     ]
