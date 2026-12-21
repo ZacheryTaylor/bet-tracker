@@ -47,7 +47,7 @@
     "espnAthleteId": "4431611",
     "espnTeamId": "3",
     "teamGamesPlayed": 14,
-    "lastSync": "2026-12-21T02:09:53.654Z"
+    "lastSync": "2026-12-21T08:58:14.870Z"
   },
   {
     "id": "bills-wins",
@@ -66,7 +66,7 @@
     "user": "Sean",
     "ties": 0,
     "teamGamesPlayed": 14,
-    "lastSync": "2026-12-21T02:09:53.701Z"
+    "lastSync": "2026-12-21T08:58:14.920Z"
   },
   {
     "id": "lions-wins",
@@ -76,16 +76,16 @@
     "sport": "nfl",
     "timeline": "season",
     "target": 11,
-    "current": 10,
+    "current": 11,
     "losses": 3,
     "stake": 10,
     "payout": 30.8,
     "notes": "$10 → $30.80",
-    "status": "open",
+    "status": "hit",
     "user": "Sean",
     "ties": 0,
-    "teamGamesPlayed": 13,
-    "lastSync": "2026-12-21T02:09:53.739Z"
+    "teamGamesPlayed": 14,
+    "lastSync": "2026-12-21T08:58:14.961Z"
   },
   {
     "id": "jaxson-dart-rush-yds",
@@ -104,7 +104,7 @@
     "user": "Sean",
     "espnAthleteId": "4689114",
     "espnTeamId": "19",
-    "lastSync": "2026-12-21T02:09:54.202Z",
+    "lastSync": "2026-12-21T08:58:15.484Z",
     "teamGamesPlayed": 14
   },
   {
@@ -124,7 +124,7 @@
     "user": "Sean",
     "espnAthleteId": "4723086",
     "espnTeamId": "3",
-    "lastSync": "2026-12-21T02:09:54.719Z",
+    "lastSync": "2026-12-21T08:58:15.804Z",
     "teamGamesPlayed": 14
   },
   {
@@ -150,7 +150,7 @@
         "user": "Sean",
         "espnAthleteId": "4360689",
         "espnTeamId": "18",
-        "lastSync": "2026-12-21T02:09:55.269Z",
+        "lastSync": "2026-12-21T08:58:16.267Z",
         "teamGamesPlayed": 14
       },
       {
@@ -164,14 +164,14 @@
         "user": "Sean",
         "espnAthleteId": "4689114",
         "espnTeamId": "19",
-        "lastSync": "2026-12-21T02:09:55.710Z",
+        "lastSync": "2026-12-21T08:58:16.494Z",
         "teamGamesPlayed": 14
       },
       {
         "subject": "Chase Brown",
         "stat": "rushingYards",
         "target": 851,
-        "current": 580,
+        "current": 668,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -179,7 +179,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:09:56.243Z"
+        "lastSync": "2026-12-21T08:58:16.982Z"
       },
       {
         "subject": "Makai Lemon",
@@ -193,7 +193,7 @@
         "espnAthleteId": "4870795",
         "espnTeamId": "21",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:09:56.773Z"
+        "lastSync": "2026-12-21T08:58:17.507Z"
       }
     ]
   },
@@ -221,21 +221,21 @@
         "espnAthleteId": "4038941",
         "espnTeamId": "24",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:09:57.371Z"
+        "lastSync": "2026-12-21T08:58:18.069Z"
       },
       {
         "subject": "Brock Bowers",
         "stat": "receivingYards",
         "target": 876,
-        "current": 731,
+        "current": 841,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4432665",
         "espnTeamId": "13",
-        "lastSync": "2026-12-21T02:09:57.854Z",
-        "teamGamesPlayed": 13
+        "lastSync": "2026-12-21T08:58:18.572Z",
+        "teamGamesPlayed": 14
       }
     ]
   },
@@ -262,7 +262,7 @@
         "user": "Sean",
         "espnAthleteId": "4259545",
         "espnTeamId": "3",
-        "lastSync": "2026-12-21T02:09:58.254Z",
+        "lastSync": "2026-12-21T08:58:18.945Z",
         "teamGamesPlayed": 14,
         "status": "hit"
       },
@@ -278,7 +278,7 @@
         "espnAthleteId": "3915416",
         "espnTeamId": "2",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:09:58.810Z"
+        "lastSync": "2026-12-21T08:58:19.593Z"
       }
     ]
   },
@@ -298,7 +298,7 @@
         "subject": "Chase Brown",
         "stat": "rushingYards",
         "target": 851,
-        "current": 580,
+        "current": 668,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -306,7 +306,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:09:59.335Z"
+        "lastSync": "2026-12-21T08:58:19.815Z"
       },
       {
         "subject": "Ashton Jeanty",
@@ -319,7 +319,7 @@
         "user": "Sean",
         "espnAthleteId": "4890973",
         "espnTeamId": "13",
-        "lastSync": "2026-12-21T02:09:59.784Z",
+        "lastSync": "2026-12-21T08:58:20.186Z",
         "teamGamesPlayed": 14
       },
       {
@@ -333,22 +333,22 @@
         "user": "Sean",
         "espnAthleteId": "4870808",
         "espnTeamId": "22",
-        "lastSync": "2026-12-21T02:10:00.280Z",
-        "teamGamesPlayed": 13
+        "lastSync": "2026-12-21T08:58:20.619Z",
+        "teamGamesPlayed": 14
       },
       {
         "subject": "Kyren Williams",
         "stat": "rushingYards",
         "target": 976,
-        "current": 711,
+        "current": 745,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4430737",
         "espnTeamId": "14",
-        "lastSync": "2026-12-21T02:10:00.998Z",
-        "teamGamesPlayed": 13
+        "lastSync": "2026-12-21T08:58:21.480Z",
+        "teamGamesPlayed": 14
       }
     ]
   },
@@ -376,13 +376,13 @@
         "espnAthleteId": "4431611",
         "espnTeamId": "3",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:01.400Z"
+        "lastSync": "2026-12-21T08:58:21.700Z"
       },
       {
         "subject": "Jonathan Taylor",
         "stat": "rushingYards",
         "target": 1251,
-        "current": 1000,
+        "current": 1016,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -390,7 +390,7 @@
         "espnAthleteId": "4242335",
         "espnTeamId": "11",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:02.094Z"
+        "lastSync": "2026-12-21T08:58:22.283Z"
       },
       {
         "subject": "DJ Moore",
@@ -404,7 +404,7 @@
         "espnAthleteId": "3915416",
         "espnTeamId": "2",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:02.544Z"
+        "lastSync": "2026-12-21T08:58:22.502Z"
       }
     ]
   },
@@ -424,21 +424,21 @@
         "subject": "Kyren Williams",
         "stat": "rushingYards",
         "target": 976,
-        "current": 711,
+        "current": 745,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4430737",
         "espnTeamId": "14",
-        "lastSync": "2026-12-21T02:10:02.985Z",
+        "lastSync": "2026-12-21T08:58:22.731Z",
         "teamGamesPlayed": 14
       },
       {
         "subject": "Chase Brown",
         "stat": "rushingYards",
         "target": 851,
-        "current": 580,
+        "current": 668,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -446,7 +446,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:03.384Z"
+        "lastSync": "2026-12-21T08:58:22.954Z"
       },
       {
         "subject": "DJ Moore",
@@ -460,7 +460,7 @@
         "espnAthleteId": "3915416",
         "espnTeamId": "2",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:03.783Z"
+        "lastSync": "2026-12-21T08:58:23.180Z"
       },
       {
         "subject": "Wan'Dale Robinson",
@@ -473,7 +473,7 @@
         "user": "Sean",
         "espnAthleteId": "4569587",
         "espnTeamId": "10",
-        "lastSync": "2026-12-21T02:10:04.459Z",
+        "lastSync": "2026-12-21T08:58:23.625Z",
         "teamGamesPlayed": 14
       }
     ]
@@ -494,14 +494,14 @@
         "subject": "Jacory Croskey-Merritt",
         "stat": "rushingYards",
         "target": 601,
-        "current": 482,
+        "current": 516,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4575131",
         "espnTeamId": "28",
-        "lastSync": "2026-12-21T02:10:04.920Z",
+        "lastSync": "2026-12-21T08:58:24.125Z",
         "teamGamesPlayed": 14
       },
       {
@@ -515,7 +515,7 @@
         "user": "Sean",
         "espnAthleteId": "4567048",
         "espnTeamId": "12",
-        "lastSync": "2026-12-21T02:10:05.439Z",
+        "lastSync": "2026-12-21T08:58:24.494Z",
         "teamGamesPlayed": 13,
         "status": "hit"
       },
@@ -523,15 +523,16 @@
         "subject": "Javonte Williams",
         "stat": "rushingYards",
         "target": 951,
-        "current": 892,
+        "current": 957,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4361579",
         "espnTeamId": "6",
-        "lastSync": "2026-12-21T02:10:05.901Z",
-        "teamGamesPlayed": 13
+        "lastSync": "2026-12-21T08:58:25.074Z",
+        "teamGamesPlayed": 14,
+        "status": "hit"
       }
     ]
   },
@@ -559,20 +560,20 @@
         "espnAthleteId": "3912547",
         "espnTeamId": "26",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:06.665Z"
+        "lastSync": "2026-12-21T08:58:25.535Z"
       },
       {
         "subject": "Matthew Stafford",
         "stat": "passingYards",
         "target": 3851,
-        "current": 3125,
+        "current": 3305,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "12483",
         "espnTeamId": "14",
-        "lastSync": "2026-12-21T02:10:07.086Z",
+        "lastSync": "2026-12-21T08:58:26.106Z",
         "teamGamesPlayed": 14
       },
       {
@@ -586,21 +587,21 @@
         "user": "Sean",
         "espnAthleteId": "4569587",
         "espnTeamId": "10",
-        "lastSync": "2026-12-21T02:10:07.556Z",
+        "lastSync": "2026-12-21T08:58:26.328Z",
         "teamGamesPlayed": 14
       },
       {
         "subject": "Jalen Coker",
         "stat": "receivingYards",
         "target": 601,
-        "current": 702,
+        "current": 720,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4695883",
         "espnTeamId": "29",
-        "lastSync": "2026-12-21T02:10:08.136Z",
+        "lastSync": "2026-12-21T08:58:26.772Z",
         "teamGamesPlayed": 14,
         "status": "hit"
       }
@@ -630,35 +631,36 @@
         "espnAthleteId": "4431611",
         "espnTeamId": "3",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:08.588Z"
+        "lastSync": "2026-12-21T08:58:27.044Z"
       },
       {
         "subject": "Bo Nix",
         "stat": "passingTouchdowns",
         "target": 25,
-        "current": 16,
+        "current": 19,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4426338",
         "espnTeamId": "7",
-        "teamGamesPlayed": 13,
-        "lastSync": "2026-12-21T02:10:09.050Z"
+        "teamGamesPlayed": 14,
+        "lastSync": "2026-12-21T08:58:27.686Z"
       },
       {
         "subject": "Javonte Williams",
         "stat": "rushingYards",
         "target": 951,
-        "current": 892,
+        "current": 957,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4361579",
         "espnTeamId": "6",
-        "lastSync": "2026-12-21T02:10:09.561Z",
-        "teamGamesPlayed": 14
+        "lastSync": "2026-12-21T08:58:27.925Z",
+        "teamGamesPlayed": 14,
+        "status": "hit"
       },
       {
         "subject": "Jayden Reed",
@@ -672,7 +674,7 @@
         "espnAthleteId": "4362249",
         "espnTeamId": "9",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:10.195Z"
+        "lastSync": "2026-12-21T08:58:28.633Z"
       }
     ]
   },
@@ -692,14 +694,14 @@
         "subject": "Javonte Williams",
         "stat": "rushingYards",
         "target": 1000,
-        "current": 892,
+        "current": 957,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4361579",
         "espnTeamId": "6",
-        "lastSync": "2026-12-21T02:10:10.591Z",
+        "lastSync": "2026-12-21T08:58:28.852Z",
         "teamGamesPlayed": 14
       },
       {
@@ -713,14 +715,14 @@
         "user": "Sean",
         "espnAthleteId": "4689114",
         "espnTeamId": "19",
-        "lastSync": "2026-12-21T02:10:11.029Z",
+        "lastSync": "2026-12-21T08:58:29.119Z",
         "teamGamesPlayed": 14
       },
       {
         "subject": "Tyler Warren",
         "stat": "receivingYards",
         "target": 775,
-        "current": 395,
+        "current": 460,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -728,27 +730,27 @@
         "espnAthleteId": "4431459",
         "espnTeamId": "11",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:11.562Z"
+        "lastSync": "2026-12-21T08:58:29.537Z"
       },
       {
         "subject": "Kyren Williams",
         "stat": "rushingYards",
         "target": 1000,
-        "current": 711,
+        "current": 745,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Sean",
         "espnAthleteId": "4430737",
         "espnTeamId": "14",
-        "lastSync": "2026-12-21T02:10:12.025Z",
+        "lastSync": "2026-12-21T08:58:29.759Z",
         "teamGamesPlayed": 14
       },
       {
         "subject": "Bo Nix",
         "stat": "passingYards",
         "target": 3500,
-        "current": 2696,
+        "current": 3022,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -756,13 +758,13 @@
         "espnAthleteId": "4426338",
         "espnTeamId": "7",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:12.463Z"
+        "lastSync": "2026-12-21T08:58:29.979Z"
       },
       {
         "subject": "Chase Brown",
         "stat": "rushingYards",
         "target": 826,
-        "current": 580,
+        "current": 668,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
@@ -770,7 +772,7 @@
         "espnAthleteId": "4362238",
         "espnTeamId": "4",
         "teamGamesPlayed": 14,
-        "lastSync": "2026-12-21T02:10:12.952Z"
+        "lastSync": "2026-12-21T08:58:30.240Z"
       }
     ]
   },
@@ -920,7 +922,7 @@
     "user": "Zach",
     "ties": 0,
     "teamGamesPlayed": 14,
-    "lastSync": "2026-12-21T02:10:13.008Z"
+    "lastSync": "2026-12-21T08:58:30.287Z"
   },
   {
     "id": "zach-justin-herbert-mvp",
@@ -957,7 +959,7 @@
     "espnAthleteId": "4431611",
     "espnTeamId": "3",
     "teamGamesPlayed": 14,
-    "lastSync": "2026-12-21T02:10:13.491Z"
+    "lastSync": "2026-12-21T08:58:30.542Z"
   },
   {
     "id": "zach-dart-jeanty-rush-parlay",
@@ -983,21 +985,21 @@
         "user": "Zach",
         "espnAthleteId": "4689114",
         "espnTeamId": "19",
-        "lastSync": "2026-12-21T02:10:13.955Z",
+        "lastSync": "2026-12-21T08:58:30.889Z",
         "teamGamesPlayed": 14
       },
       {
         "subject": "Ashton Jeanty",
         "stat": "rushingYards",
         "target": 976,
-        "current": 555,
+        "current": 594,
         "sport": "nfl",
         "timeline": "season",
         "kind": "player-prop",
         "user": "Zach",
         "espnAthleteId": "4890973",
         "espnTeamId": "13",
-        "lastSync": "2026-12-21T02:10:14.428Z",
+        "lastSync": "2026-12-21T08:58:31.171Z",
         "teamGamesPlayed": 14
       }
     ]
